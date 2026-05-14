@@ -1,0 +1,447 @@
+/* 1. CONFIGURAÇÃO GLOBAL (Visual da Página) */
+* {
+	box-sizing: border-box;
+	/* Quando você usa essa propriedade, você está
+	 dizendo ao navegador: "O tamanho que eu dei
+	 é o tamanho final. Se eu adicionar borda ou 
+	 espaço interno, dê um jeito de espremer o 
+	 conteúdo lá dentro." */
+}
+
+/* Evita que bordas estuquem o tamanho dos elementos */
+
+body {
+	margin: 0;
+	/* Tira o espaço em branco padrão que vem nas bordas da página */
+	display: flex;
+	/* Ativa o 'modo organizador' para alinhar os elementos facilmente */
+	flex-direction: column;
+	/* Empilha os elementos um embaixo do outro (como uma coluna) */
+	align-items: center;
+	/* Alinha todos os elementos exatamente no centro horizontal */
+	background: rgb(96, 187, 237);
+	/* Define a cor de fundo (esse é o azul que você escolheu) */
+	padding: 0px;
+	/* Cria um espaço de respiro no topo para o título não grudar no teto */
+	font-family: sans-serif;
+	/* Escolhe uma fonte limpa e sem 'pezinhos' nas letras */
+	min-height: 100vh;
+	/* Garante que o fundo cubra a tela inteira, mesmo se tiver pouco conteúdo */
+}
+
+/* imagem topo */
+.banner-topo {
+	padding-top: 10px;
+	width: 100%;
+	/* Garante que o container ocupe toda a largura da tela */
+	height: 300px;
+	/* Define a altura fixa que você pediu */
+	overflow: hidden;
+	/* Esconde qualquer parte da imagem que sobrar para fora dos 30px */
+	margin: 0;
+	/* Garante que não haja margens laterais */
+}
+
+.banner-topo img {
+	width: 100%;
+	/* Faz a imagem esticar para ocupar toda a largura */
+	height: 100%;
+	/* Faz a imagem ocupar toda a altura do container (30px) */
+	object-fit: cover;
+	/* O SEGREDO: Corta a imagem proporcionalmente para não ficar "achatada" */
+	object-position: center;
+	/* Garante que o meio da foto apareça */
+
+}
+/* Os Efeitos da classe .frame  */
+.frame {
+	animation: shape 4s linear infinite;
+	--s1: shape(from 72.15px 24.56px, curve to calc(4.17% + 73.33px) 6px with calc(0% + 80px) 7px, curve to calc(12.5% + 60px) 5px with calc(8.33% + 66.67px) 5px, curve to calc(20.83% + 46.67px) 14px with calc(16.67% + 53.33px) 5px, curve to calc(29.17% + 33.33px) 21.5px with calc(25% + 40px) 23px, curve to calc(37.5% + 20px) 26px with calc(33.33% + 26.67px) 20px, curve to calc(45.83% + 6.67px) 27px with calc(41.67% + 13.33px) 32px, curve to calc(54.17% + -6.67px) 30.5px with calc(50% + 0px) 22px, curve to calc(62.5% + -20px) 28.5px with calc(58.33% + -13.33px) 39px, curve to calc(70.83% + -33.33px) 14px with calc(66.67% + -26.67px) 18px, curve to calc(79.17% + -46.67px) 6.5px with calc(75% + -40px) 10px, curve to calc(87.5% + -60px) 4.5px with calc(83.33% + -53.33px) 3px, curve to calc(95.83% + -73.33px) 20.5px with calc(91.67% + -66.67px) 6px, curve to calc(100% - 66.41px) 24.7px with calc(100% - 80px) 35px, curve to calc(100% - 44.85px) 25.64px with calc(100% - 52.83px) 14.4px, curve to calc(100% - 39.03px) 50.4px with calc(100% - 36.87px) 36.87px, curve to calc(100% - 27.6px) 71.96px with calc(100% - 41.2px) 63.93px, curve to calc(100% - 22px) calc(5.56% + 71.11px) with calc(100% - 14px) calc(0% + 80px), curve to calc(100% - 17px) calc(16.67% + 53.33px) with calc(100% - 30px) calc(11.11% + 62.22px), curve to calc(100% - 14.5px) calc(27.78% + 35.56px) with calc(100% - 4px) calc(22.22% + 44.44px), curve to calc(100% - 29.5px) calc(38.89% + 17.78px) with calc(100% - 25px) calc(33.33% + 26.67px), curve to calc(100% - 20.5px) calc(50% + 0.00px) with calc(100% - 34px) calc(44.44% + 8.89px), curve to calc(100% - 15px) calc(61.11% + -17.78px) with calc(100% - 7px) calc(55.56% + -8.89px), curve to calc(100% - 27px) calc(72.22% + -35.56px) with calc(100% - 23px) calc(66.67% + -26.67px), curve to calc(100% - 26px) calc(83.33% + -53.33px) with calc(100% - 31px) calc(77.78% + -44.44px), curve to calc(100% - 12px) calc(94.44% + -71.11px) with calc(100% - 21px) calc(88.89% + -62.22px), curve to calc(100% - 17.02px) calc(100% - 69.86px) with calc(100% - 3px) calc(100% - 80px), curve to calc(100% - 34.66px) calc(100% - 49px) with calc(100% - 31.03px) calc(100% - 59.72px), curve to calc(100% - 50.15px) calc(100% - 37.43px) with calc(100% - 38.28px) calc(100% - 38.28px), curve to calc(100% - 71.01px) calc(100% - 22.79px) with calc(100% - 62.01px) calc(100% - 36.58px), curve to calc(95.83% - 73.33px) calc(100% - 15px) with calc(100% - 80px) calc(100% - 9px), curve to calc(87.5% - 60px) calc(100% - 22px) with calc(91.67% - 66.67px) calc(100% - 21px), curve to calc(79.17% - 46.67px) calc(100% - 29.5px) with calc(83.33% - 53.33px) calc(100% - 23px), curve to calc(70.83% - 33.33px) calc(100% - 23.5px) with calc(75% - 40px) calc(100% - 36px), curve to calc(62.5% - 20px) calc(100% - 20px) with calc(66.67% - 26.67px) calc(100% - 11px), curve to calc(54.17% - 6.67px) calc(100% - 31.5px) with calc(58.33% - 13.33px) calc(100% - 29px), curve to calc(45.83% - -6.67px) calc(100% - 30.5px) with calc(50% - 0px) calc(100% - 34px), curve to calc(37.5% - -20px) calc(100% - 21px) with calc(41.67% - -13.33px) calc(100% - 27px), curve to calc(29.17% - -33.33px) calc(100% - 23.5px) with calc(33.33% - -26.67px) calc(100% - 15px), curve to calc(20.83% - -46.67px) calc(100% - 21px) with calc(25% - -40px) calc(100% - 32px), curve to calc(12.5% - -60px) calc(100% - 11px) with calc(16.67% - -53.33px) calc(100% - 10px), curve to calc(4.17% - -73.33px) calc(100% - 23px) with calc(8.33% - -66.67px) calc(100% - 12px), curve to 69.09px calc(100% - 30.67px) with 80px calc(100% - 34px), curve to 48.23px calc(100% - 32.81px) with 58.19px calc(100% - 27.34px), curve to 34.2px calc(100% - 48.81px) with 38.28px calc(100% - 38.28px), curve to 34.56px calc(100% - 69.67px) with 30.11px calc(100% - 59.34px), curve to 21.5px calc(94.44% - 71.11px) with 39px calc(100% - 80px), curve to 6px calc(83.33% - 53.33px) with 4px calc(88.89% - 62.22px), curve to 15.5px calc(72.22% - 35.56px) with 8px calc(77.78% - 44.44px), curve to 12.5px calc(61.11% - 17.78px) with 23px calc(66.67% - 26.67px), curve to 7.5px calc(50% - 0px) with 2px calc(55.56% - 8.89px), curve to 7px calc(38.89% - -17.78px) with 13px calc(44.44% - -8.89px), curve to 13.5px calc(27.78% - -35.56px) with 1px calc(33.33% - -26.67px), curve to 28.5px calc(16.67% - -53.33px) with 26px calc(22.22% - -44.44px), curve to 35.5px calc(5.56% - -71.11px) with 31px calc(11.11% - -62.22px), curve to 23.04px 64.69px with 40px 80px, curve to 21.83px 43.48px with 6.09px 49.39px, curve to 50.94px 39.85px with 37.57px 37.57px, curve to 72.15px 24.56px with 64.31px 42.12px);
+	--s2: shape(from 65.08px 19.47px, curve to calc(4.17% + 73.33px) 16.5px with calc(0% + 80px) 31px, curve to calc(12.5% + 60px) 10.5px with calc(8.33% + 66.67px) 2px, curve to calc(20.83% + 46.67px) 20px with calc(16.67% + 53.33px) 19px, curve to calc(29.17% + 33.33px) 13.5px with calc(25% + 40px) 21px, curve to calc(37.5% + 20px) 18px with calc(33.33% + 26.67px) 6px, curve to calc(45.83% + 6.67px) 24.5px with calc(41.67% + 13.33px) 30px, curve to calc(54.17% + -6.67px) 24px with calc(50% + 0px) 19px, curve to calc(62.5% + -20px) 31.5px with calc(58.33% + -13.33px) 29px, curve to calc(70.83% + -33.33px) 30px with calc(66.67% + -26.67px) 34px, curve to calc(79.17% + -46.67px) 21.5px with calc(75% + -40px) 26px, curve to calc(87.5% + -60px) 19.5px with calc(83.33% + -53.33px) 17px, curve to calc(95.83% + -73.33px) 18.5px with calc(91.67% + -66.67px) 22px, curve to calc(100% - 66.03px) 13.78px with calc(100% - 80px) 15px, curve to calc(100% - 39.16px) 19.41px with calc(100% - 52.06px) 12.56px, curve to calc(100% - 32.8px) 44.71px with calc(100% - 26.26px) 26.26px, curve to calc(100% - 34.17px) 71.58px with calc(100% - 39.35px) 63.16px, curve to calc(100% - 24px) calc(5.56% + 71.11px) with calc(100% - 29px) calc(0% + 80px), curve to calc(100% - 27.5px) calc(16.67% + 53.33px) with calc(100% - 19px) calc(11.11% + 62.22px), curve to calc(100% - 30px) calc(27.78% + 35.56px) with calc(100% - 36px) calc(22.22% + 44.44px), curve to calc(100% - 13px) calc(38.89% + 17.78px) with calc(100% - 24px) calc(33.33% + 26.67px), curve to calc(100% - 13.5px) calc(50% + 0.00px) with calc(100% - 2px) calc(44.44% + 8.89px), curve to calc(100% - 27.5px) calc(61.11% + -17.78px) with calc(100% - 25px) calc(55.56% + -8.89px), curve to calc(100% - 29px) calc(72.22% + -35.56px) with calc(100% - 30px) calc(66.67% + -26.67px), curve to calc(100% - 22.5px) calc(83.33% + -53.33px) with calc(100% - 28px) calc(77.78% + -44.44px), curve to calc(100% - 12.5px) calc(94.44% + -71.11px) with calc(100% - 17px) calc(88.89% + -62.22px), curve to calc(100% - 13.51px) calc(100% - 67.37px) with calc(100% - 8px) calc(100% - 80px), curve to calc(100% - 29.01px) calc(100% - 46.87px) with calc(100% - 19.02px) calc(100% - 54.74px), curve to calc(100% - 47.25px) calc(100% - 29.93px) with calc(100% - 38.99px) calc(100% - 38.99px), curve to calc(100% - 67.75px) calc(100% - 28.44px) with calc(100% - 55.51px) calc(100% - 20.87px), curve to calc(95.83% - 73.33px) calc(100% - 19.5px) with calc(100% - 80px) calc(100% - 36px), curve to calc(87.5% - 60px) calc(100% - 5px) with calc(91.67% - 66.67px) calc(100% - 3px), curve to calc(79.17% - 46.67px) calc(100% - 15.5px) with calc(83.33% - 53.33px) calc(100% - 7px), curve to calc(70.83% - 33.33px) calc(100% - 23px) with calc(75% - 40px) calc(100% - 24px), curve to calc(62.5% - 20px) calc(100% - 25px) with calc(66.67% - 26.67px) calc(100% - 22px), curve to calc(54.17% - 6.67px) calc(100% - 21.5px) with calc(58.33% - 13.33px) calc(100% - 28px), curve to calc(45.83% - -6.67px) calc(100% - 14px) with calc(50% - 0px) calc(100% - 15px), curve to calc(37.5% - -20px) calc(100% - 10px) with calc(41.67% - -13.33px) calc(100% - 13px), curve to calc(29.17% - -33.33px) calc(100% - 6px) with calc(33.33% - -26.67px) calc(100% - 7px), curve to calc(20.83% - -46.67px) calc(100% - 16.5px) with calc(25% - -40px) calc(100% - 5px), curve to calc(12.5% - -60px) calc(100% - 24.5px) with calc(16.67% - -53.33px) calc(100% - 28px), curve to calc(4.17% - -73.33px) calc(100% - 13px) with calc(8.33% - -66.67px) calc(100% - 21px), curve to 71.2px calc(100% - 21.25px) with 80px calc(100% - 5px), curve to 44.68px calc(100% - 32.23px) with 62.4px calc(100% - 37.5px), curve to 24.38px calc(100% - 41.43px) with 26.97px calc(100% - 26.97px), curve to 11.9px calc(100% - 67.95px) with 21.8px calc(100% - 55.89px), curve to 5px calc(94.44% - 71.11px) with 2px calc(100% - 80px), curve to 6.5px calc(83.33% - 53.33px) with 8px calc(88.89% - 62.22px), curve to 7px calc(72.22% - 35.56px) with 5px calc(77.78% - 44.44px), curve to 7px calc(61.11% - 17.78px) with 9px calc(66.67% - 26.67px), curve to 17px calc(50% - 0px) with 5px calc(55.56% - 8.89px), curve to 18px calc(38.89% - -17.78px) with 29px calc(44.44% - -8.89px), curve to 15.5px calc(27.78% - -35.56px) with 7px calc(33.33% - -26.67px), curve to 16.5px calc(16.67% - -53.33px) with 24px calc(22.22% - -44.44px), curve to 9.5px calc(5.56% - -71.11px) with 9px calc(11.11% - -62.22px), curve to 16.82px 68.33px with 10px 80px, curve to 31.32px 47.82px with 23.64px 56.66px, curve to 44.57px 23.46px with 38.99px 38.99px, curve to 65.08px 19.47px with 50.15px 7.94px);
+	--s3: shape(from 57.95px 15.9px, curve to calc(4.17% + 64.17px) 15.5px with calc(0% + 70px) 20px, curve to calc(12.5% + 52.5px) 10px with calc(8.33% + 58.33px) 11px, curve to calc(20.83% + 40.83px) 14.5px with calc(16.67% + 46.67px) 9px, curve to calc(29.17% + 29.17px) 27.5px with calc(25% + 35px) 20px, curve to calc(37.5% + 17.5px) 29px with calc(33.33% + 23.33px) 35px, curve to calc(45.83% + 5.83px) 27.5px with calc(41.67% + 11.67px) 23px, curve to calc(54.17% + -5.83px) 24.5px with calc(50% + 0px) 32px, curve to calc(62.5% + -17.5px) 14px with calc(58.33% + -11.67px) 17px, curve to calc(70.83% + -29.17px) 16.5px with calc(66.67% + -23.33px) 11px, curve to calc(79.17% + -40.83px) 21.5px with calc(75% + -35px) 22px, curve to calc(87.5% + -52.5px) 27px with calc(83.33% + -46.67px) 21px, curve to calc(95.83% + -64.17px) 20px with calc(91.67% + -58.33px) 33px, curve to calc(100% - 56.8px) 6.63px with calc(100% - 70px) 7px, curve to calc(100% - 36.64px) 17.97px with calc(100% - 43.59px) 6.25px, curve to calc(100% - 27.67px) 40.66px with calc(100% - 29.69px) 29.69px, curve to calc(100% - 15.83px) 60.82px with calc(100% - 25.65px) 51.63px, curve to calc(100% - 12.5px) calc(5.56% + 62.22px) with calc(100% - 6px) calc(0% + 70px), curve to calc(100% - 13.5px) calc(16.67% + 46.67px) with calc(100% - 19px) calc(11.11% + 54.44px), curve to calc(100% - 17.5px) calc(27.78% + 31.11px) with calc(100% - 8px) calc(22.22% + 38.89px), curve to calc(100% - 24.5px) calc(38.89% + 15.56px) with calc(100% - 27px) calc(33.33% + 23.33px), curve to calc(100% - 27px) calc(50% + 0.00px) with calc(100% - 22px) calc(44.44% + 7.78px), curve to calc(100% - 16.5px) calc(61.11% + -15.56px) with calc(100% - 32px) calc(55.56% + -7.78px), curve to calc(100% - 15.5px) calc(72.22% + -31.11px) with calc(100% - 1px) calc(66.67% + -23.33px), curve to calc(100% - 25.5px) calc(83.33% + -46.67px) with calc(100% - 30px) calc(77.78% + -38.89px), curve to calc(100% - 14px) calc(94.44% + -62.22px) with calc(100% - 21px) calc(88.89% + -54.44px), curve to calc(100% - 9.4px) calc(100% - 57.95px) with calc(100% - 7px) calc(100% - 70px), curve to calc(100% - 25.34px) calc(100% - 42.39px) with calc(100% - 11.8px) calc(100% - 45.89px), curve to calc(100% - 46.41px) calc(100% - 35.04px) with calc(100% - 38.89px) calc(100% - 38.89px), curve to calc(100% - 61.96px) calc(100% - 31.1px) with calc(100% - 53.93px) calc(100% - 31.2px), curve to calc(95.83% - 64.17px) calc(100% - 32.5px) with calc(100% - 70px) calc(100% - 31px), curve to calc(87.5% - 52.5px) calc(100% - 17.5px) with calc(91.67% - 58.33px) calc(100% - 34px), curve to calc(79.17% - 40.83px) calc(100% - 13px) with calc(83.33% - 46.67px) calc(100% - 1px), curve to calc(70.83% - 29.17px) calc(100% - 27.5px) with calc(75% - 35px) calc(100% - 25px), curve to calc(62.5% - 17.5px) calc(100% - 29.5px) with calc(66.67% - 23.33px) calc(100% - 30px), curve to calc(54.17% - 5.83px) calc(100% - 16.5px) with calc(58.33% - 11.67px) calc(100% - 29px), curve to calc(45.83% - -5.83px) calc(100% - 3.5px) with calc(50% - 0px) calc(100% - 4px), curve to calc(37.5% - -17.5px) calc(100% - 2px) with calc(41.67% - -11.67px) calc(100% - 3px), curve to calc(29.17% - -29.17px) calc(100% - 12px) with calc(33.33% - -23.33px) calc(100% - 1px), curve to calc(20.83% - -40.83px) calc(100% - 20.5px) with calc(25% - -35px) calc(100% - 23px), curve to calc(12.5% - -52.5px) calc(100% - 24.5px) with calc(16.67% - -46.67px) calc(100% - 18px), curve to calc(4.17% - -64.17px) calc(100% - 25.5px) with calc(8.33% - -58.33px) calc(100% - 31px), curve to 58.9px calc(100% - 18.21px) with 70px calc(100% - 20px), curve to 42.64px calc(100% - 26.94px) with 47.8px calc(100% - 16.41px), curve to 26.94px calc(100% - 42.64px) with 37.47px calc(100% - 37.47px), curve to 11.71px calc(100% - 58.9px) with 16.41px calc(100% - 47.8px), curve to 11.5px calc(94.44% - 62.22px) with 7px calc(100% - 70px), curve to 13.5px calc(83.33% - 46.67px) with 16px calc(88.89% - 54.44px), curve to 12.5px calc(72.22% - 31.11px) with 11px calc(77.78% - 38.89px), curve to 11.5px calc(61.11% - 15.56px) with 14px calc(66.67% - 23.33px), curve to 6.5px calc(50% - 0px) with 9px calc(55.56% - 7.78px), curve to 10.5px calc(38.89% - -15.56px) with 4px calc(44.44% - -7.78px), curve to 25.5px calc(27.78% - -31.11px) with 17px calc(33.33% - -23.33px), curve to 27px calc(16.67% - -46.67px) with 34px calc(22.22% - -38.89px), curve to 24px calc(5.56% - -62.22px) with 20px calc(11.11% - -54.44px), curve to 32.37px 63.11px with 28px 70px, curve to 40.29px 50.03px with 36.74px 56.22px, curve to 44.86px 27.82px with 43.84px 43.84px, curve to 57.95px 15.9px with 45.89px 11.8px);
+}
+
+@keyframes shape {
+
+	0%,
+	to {
+		clip-path: var(--s1)
+	}
+
+	33.3% {
+		clip-path: var(--s2)
+	}
+
+	66.6% {
+		clip-path: var(--s3)
+	}
+}
+
+/* 3. Espaçamento para o Título */
+/* Isso mantém o seu título e menus centralizados */
+
+/* Como tiramos o padding do body, precisamos dar espaço pro título não grudar na imagem */
+.header-central {
+	margin-top: 40px;
+	/* Dá um espaço entre a imagem do topo e o nome do restaurante */
+	text-align: center;
+}
+
+.text-center {
+	text-align: center;
+}
+
+/* 2. ANIMAÇÕES (Os Roteiros) */
+@keyframes pulso {
+
+	0%,
+	100% {
+		transform: scale(1);
+		opacity: 1;
+	}
+
+	50% {
+		transform: scale(1.05);
+		opacity: 0.9;
+	}
+}
+
+@keyframes passarBichos {
+	to {
+		transform: translateX(-50%);
+	}
+}
+
+@keyframes marquee {
+	from {
+		left: 100%;
+	}
+
+	to {
+		left: -100%;
+	}
+}
+
+/* 3. CABEÇALHO E LETREIRO */
+.header-central {
+	text-align: center;
+	width: 100%;
+	margin-bottom: 80px;
+}
+
+.container-titulo {
+	width: 100%;
+	/* Obriga o container a ocupar a tela toda */
+	display: flex;
+	/* Ativa o flexbox */
+	flex-direction: column;
+	/* Garante que o texto fique em coluna se quebrar linha */
+	align-items: center;
+	/* Centraliza horizontalmente o que estiver dentro */
+	justify-content: center;
+	/* Centraliza verticalmente */
+	text-align: center;
+	/* Garante que o texto em si fique centralizado */
+	margin: 20px 0;
+	/* Dá um espaço em cima e embaixo */
+	animation: pulso 2s infinite ease-in-out;
+}
+
+
+
+
+.titulo-principal {
+	font-family: 'Arial Black', sans-serif;
+	font-size: 70px;
+	color: #000;
+	margin: 0;
+}
+
+
+/* --- LETREIRO DOS ANIMAIS (VERSÃO GIGANTE) --- */
+.letreiro-animais {
+	width: 100%;
+	overflow: hidden;
+	white-space: nowrap;
+	padding: 20px 0;
+}
+
+/* Aqui é onde a mágica acontece */
+.marquee-content {
+	display: inline-block;
+	animation: passarBichos 10s linear infinite;
+}
+
+/* Este seletor garante que QUALQUER coisa dentro do letreiro cresça */
+.marquee-content span,
+.marquee-content i,
+.bichos {
+	font-size: 120px !important;
+	/* O !important garante que ninguém ignore essa ordem */
+	padding-right: 50px;
+	display: inline-block;
+}
+
+@keyframes passarBichos {
+	from {
+		transform: translateX(0);
+	}
+
+	to {
+		transform: translateX(-50%);
+	}
+}
+
+/* 4. BOTÕES 3D (Efeito de Cubo que Gira) inicio */
+.menu-container {
+	display: flex;
+	gap: 30px;
+	margin-bottom: 60px;
+	/* background-color: #494949; */
+	justify-content: center;
+	/* ISSO CENTRALIZA OS BOTÕES */
+
+}
+
+.btn-3d {
+	position: relative;
+	width: 150px;
+	height: 50px;
+	transform-style: preserve-3d;
+	transition: 0.5s;
+}
+
+.btn-3d:hover {
+	transform: perspective(1000px) rotateX(90deg);
+}
+
+.btn-3d span {
+	position: absolute;
+	inset: 0;
+
+	/* Atalho para top/left/width/height 100% */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-weight: bold;
+	border: 2px solid #f8f3f3;
+	background: rgba(1, 59, 248, 0.9);
+	backface-visibility: hidden;
+	transition: 0.5s;
+	color: #f8f3f3;
+}
+
+.btn-3d:hover span {
+	background: #e11212;
+	color: #fff;
+}
+
+/* Posicionamento das faces do botão */
+.btn-3d span:nth-child(1) {
+	transform: translateZ(25px);
+}
+
+.btn-3d span:nth-child(2) {
+	transform: rotateX(-90deg) translateZ(25px);
+}
+
+/* botão que gira fim */
+
+/* Classe da menssagem seja bem-vindo */
+.inner {
+	font-size: 22px;
+	/*Muda o tamanho da fonte*/
+	text-align: center;
+	/*Centraliza o texto*/
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+	/*coloca sombra no texto*/
+}
+
+/* fim seja bem-vindo*/
+
+/*==================================Cards início=================================*/
+/* 5. CARDS DE COMIDA (Efeito de Elevação) */
+.cards-wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 20px;
+	padding: 20px;
+}
+
+.card {
+	background: white;
+	border-radius: 15px;
+	width: 250px;
+	overflow: hidden;
+	transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+	transform: translateY(-15px) scale(1.03);
+	box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card-img {
+	width: 100%;
+	height: 180px;
+	object-fit: cover;
+	transition: 0.5s;
+}
+
+/*==================================Cards fim=================================*/
+/* 6. FORMULÁRIO (Efeito de Foco/Zoom) */
+
+.contato-container {
+	background: rgba(255, 255, 255, 0.3);
+	/* Fundo sutil */
+	padding: 40px;
+	border-radius: 20px;
+	width: 90%;
+	max-width: 800px;
+	margin: 40px auto;
+}
+
+/* 2. O FORMULÁRIO (O pai de todos) */
+.form-contato {
+	display: flex !important;
+	/* FORÇA o modo organizador */
+	flex-direction: column;
+	/* Empilha as LINHAS */
+	gap: 15px;
+	/* Espaço entre cada andar do formulário */
+}
+
+/* 3. AS LINHAS (Onde os campos ficam lado a lado) */
+.input-row {
+	display: flex !important;
+	/* FORÇA o modo lado a lado */
+	flex-direction: row;
+	/* Garante que seja horizontal */
+	gap: 15px;
+	/* Espaço entre os campos vizinhos */
+	width: 100%;
+}
+
+/* 4. OS CAMPOS (Inputs e Textarea) */
+.form-contato input,
+.form-contato textarea {
+	padding: 15px;
+	border-radius: 10px;
+	border: none;
+	font-size: 16px;
+	width: 100%;
+	/* Ocupa o espaço que o FLEX der para ele */
+	box-sizing: border-box;
+	/* Lembra? Para a borda não expulsar o campo */
+}
+
+/* 5. AS PROPORÇÕES (A mágica da divisão) */
+/* Se a linha tiver flex-1 e flex-3, o flex-3 será 3x maior */
+.flex-1 {
+	flex: 1 !important;
+}
+
+.flex-2 {
+	flex: 2 !important;
+}
+
+.flex-3 {
+	flex: 3 !important;
+}
+
+/* 6. O BOTÃO (Para não ficar pequeno como na imagem) */
+.btn-enviar {
+	background: #262626;
+	color: white;
+	padding: 15px 30px;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	font-weight: bold;
+	width: fit-content;
+	/* O botão fica do tamanho do texto */
+	align-self: center;
+	/* Centraliza o botão no meio do formulário */
+}
+
+/* --- FOOTER SOCIAL --- */
+.social-footer {
+	width: 100%;
+	padding: 40px 0;
+	background: #070000;
+	display: flex;
+	justify-content: center;
+}
+
+.social-icons {
+	display: flex;
+	list-style: none;
+	gap: 15px;
+}
+
+.social-icons li a {
+	width: 60px;
+	height: 60px;
+	background-color: #fff;
+	text-align: center;
+	line-height: 60px;
+	font-size: 25px;
+	display: block;
+	border-radius: 50%;
+	position: relative;
+	overflow: hidden;
+	/* Corta a cor que vem de baixo */
+	border: 3px solid #fff;
+	z-index: 1;
+	transition: .5s;
+	color: #262626;
+	/* Cor inicial do ícone */
+	text-decoration: none;
+}
+
+/* O "Segredo": A cor que sobe */
+.social-icons li a:before {
+	content: "";
+	position: absolute;
+	top: 100%;
+	/* Começa escondido abaixo do botão */
+	left: 0;
+	width: 100%;
+	height: 100%;
+	transition: .5s;
+	z-index: -1;
+	/* Fica atrás do ícone, mas na frente do fundo branco */
+}
+
+/* Quando passa o mouse */
+.social-icons li a:hover {
+	color: #fff;
+	/* Muda o ícone para branco */
+}
+
+.social-icons li a:hover:before {
+	top: 0;
+	/* Sobe a cor de fundo */
+}
+
+/* Cores específicas de cada rede */
+.social-icons li:nth-child(1) a:before {
+	background: #3b5999;
+}
+
+/* Facebook */
+.social-icons li:nth-child(2) a:before {
+	background: #55acee;
+}
+
+/* Twitter */
+.social-icons li:nth-child(3) a:before {
+	background: #0077b5;
+}
+
+/* LinkedIn */
+.social-icons li:nth-child(4) a:before {
+	background: #dd4b39;
+}
