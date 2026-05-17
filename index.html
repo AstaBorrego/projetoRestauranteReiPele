@@ -1,179 +1,61 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>CEU Rei Pele</title>
-    <!-- icone da aba do site -->
-    <link rel="shortcut icon" href="/img/comida1.png" type="image/x-icon">
-    <!-- Font Awesome para os ícones do rodapé -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css">
-    <!-- One procurar o código dos icones https://fontawesome.com/v5/search -->
-    <!-- Link para o arquivo CSS para os efeitos e cores -->
-    <link rel="stylesheet" href="./css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌞🌧️Explorador do clima</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <div class="banner-topo frame">
-        <img src="./img/topoImagem.jpeg" alt="Banner do Topo">
-    </div>
-    <div class="container-titulo">
-        <h1 class="tituloPrincipal">🤪Restaurante Vai com Deus🤪</h1>
-        <marquee class="bichos">🐟🐂🐔🍗🍜🥩🥗🦐🦑🍡🧁🫕🍝</marquee>
-    </div>
-    <nav class="menu-container">
-        <a href="index.html" class="btn-3d">
-            <span>Home</span>
-            <span>Home</span>
-        </a>
-        <a href="#prato1" class="btn-3d">
-            <span>Galeria</span>
-            <span>Galeria</span>
-        </a>
-        <a href="contato.html" class="btn-3d">
-            <span>Contato</span>
-            <span>Contato</span>
-        </a>
-    </nav>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Explore o Tempo</h1>
+            <p>Mantenha-se atualizado sobre as últimas condições meteorológicas.</p>
+        </header>
 
-    <div class="box">
-        <div class="inner">
-            <span>Seja bem-vindo</span>
+        <div class="search-container">
+            <input type="text" id="city" placeholder="Entre com o nome da cidade...">
+            <button onclick="getWeather()">Buscar</button>
         </div>
-        <div class="inner">
-            <span>Ao restaurante Vai com Deus</span>
+
+        <div class="weather-container">
+            <section class="current-weather">
+                <div class="icon">
+                    <!-- Icone da corrente cidade -->
+                </div>
+                <div class="info">
+                    <h2 id="cityName">Cidade</h2>
+                    <p id="temperature">--°C</p>
+                    <p id="description">Descrição: --</p>
+                </div>
+            </section>
+
+            <section class="forecast">
+               <!-- Previsão de dias -->
+                <div class="day">
+                    <p class="weekday">Dia</p>
+                    <div class="icon"></div>
+                    <p class="temp">--°C</p>
+                </div>
+                <div class="day">
+                    <p class="weekday">Dia</p>
+                    <div class="icon"></div>
+                    <p class="temp">--°C</p>
+                </div>
+                <div class="day">
+                    <p class="weekday">Dia</p>
+                    <div class="icon"></div>
+                    <p class="temp">--°C</p>
+                </div>
+                <div class="day">
+                    <p class="weekday">Dia</p>
+                    <div class="icon"></div>
+                    <p class="temp">--°C</p>
+                </div>
+            </section>
         </div>
     </div>
 
-    <div class="text-center">
-        <h1>Inovação e Dedicação</h1>
-        <hr>
-    </div>
-
-
-   
-
-
+    <script src="js/script.js"></script>
 </body>
-
-</html>
-    <div class="banner-topo frame">
-        <img src="./img/topoImagem.jpeg" alt="Banner do Topo">
-    </div>
-    <div class="container-titulo">
-        <h1 class="tituloPrincipal">🤪Restaurante Vai com Deus🤪</h1>
-        <marquee class="bichos">🐟🐂🐔🍗🍜🥩🥗🦐🦑🍡🧁🫕🍝</marquee>
-    </div>
-    <nav class="menu-container">
-        <a href="index.html" class="btn-3d">
-            <span>Home</span>
-            <span>Home</span>
-        </a>
-        <a href="#prato1" class="btn-3d">
-            <span>Galeria</span>
-            <span>Galeria</span>
-        </a>
-        <a href="contato.html" class="btn-3d">
-            <span>Contato</span>
-            <span>Contato</span>
-        </a>
-    </nav>
-
-    <div class="box">
-        <div class="inner">
-            <span>Seja bem-vindo</span>
-        </div>
-        <div class="inner">
-            <span>Ao restaurante Vai com Deus</span>
-        </div>
-    </div>
-
-    <div class="text-center">
-        <h1>Inovação e Dedicação</h1>
-        <hr>
-    </div>
-
-
-   
-
-
-</body>
-
-</html>
-    <h2>Nossa Galeria de Refeições</h2>
-    </div>
-
-    <section id="prato1" class="cards-wrapper">
-        <div class="card">
-            <img src="./img/comida1.png" alt="Petisco" class="card-img">
-            <div class="card-content">
-                <h3 class="card-title">Bolinhos Crocantes</h3>
-                <p class="card-description">Fritos na hora com pimenta fresca.</p>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="./img/comida2.png" alt="Café" class="card-img">
-            <div class="card-content">
-                <h3 class="card-title">Café da Manhã</h3>
-                <p class="card-description">Ovos com bacon e torradas rústicas.</p>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="./img/comida3.png" alt="Oriental" class="card-img">
-            <div class="card-content">
-                <h3 class="card-title">Pani Puri</h3>
-                <p class="card-description">Sabores autênticos do oriente.</p>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="./img/comida4.png" alt="Churrasco" class="card-img">
-            <div class="card-content">
-                <h3 class="card-title">Churrasco Bowl</h3>
-                <p class="card-description">Carne suculenta com farofa e batata.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER ADAPTADO -->
-    <footer class="social-footer">
-        <ul class="social-icons">
-            <li>
-                <a href="#"><i class="fab fa-facebook-f icon"></i></a>
-            </li>
-            <li>
-                <a href="#"><i class="fab fa-twitter icon"></i></a>
-            </li>
-            <li>
-                <a href="#"><i class="fab fa-linkedin-in icon"></i></a>
-            </li>
-            <li>
-                <a href="#"><i class="fab fa-google-plus-g icon"></i></a>
-            </li>
-        </ul>
-    </footer>
-
-    <!-- Vlibras inicio  -->
-    <div vw class="enabled">
-        <div vw-access-button class="active"></div>
-        <div vw-plugin-wrapper>
-            <div class="vw-plugin-top-wrapper"></div>
-        </div>
-    </div>
-
-
-
-    <!-- vlibras fim -->
-
-</body>
-<!-- Importante: chame o script logo abaixo do fechamento do body -->
-<script src="js/jsmain.js"></script>
-<!-- Script VLibras -->
-<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
-<script>
-    new window.VLibras.Widget('https://vlibras.gov.br/app');
-</script>
-
 </html>
